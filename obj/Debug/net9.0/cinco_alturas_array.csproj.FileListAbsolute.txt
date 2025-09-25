@@ -1,0 +1,14 @@
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/cinco_alturas_array.GeneratedMSBuildEditorConfig.editorconfig
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/cinco_alturas_array.AssemblyInfoInputs.cache
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/cinco_alturas_array.AssemblyInfo.cs
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/cinco_alturas_array.csproj.CoreCompileInputs.cache
+/home/linux/Programacion/C Sharp/cinco_alturas_array/bin/Debug/net9.0/cinco_alturas_array
+/home/linux/Programacion/C Sharp/cinco_alturas_array/bin/Debug/net9.0/cinco_alturas_array.deps.json
+/home/linux/Programacion/C Sharp/cinco_alturas_array/bin/Debug/net9.0/cinco_alturas_array.runtimeconfig.json
+/home/linux/Programacion/C Sharp/cinco_alturas_array/bin/Debug/net9.0/cinco_alturas_array.dll
+/home/linux/Programacion/C Sharp/cinco_alturas_array/bin/Debug/net9.0/cinco_alturas_array.pdb
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/cinco_alturas_array.dll
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/refint/cinco_alturas_array.dll
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/cinco_alturas_array.pdb
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/cinco_alturas_array.genruntimeconfig.cache
+/home/linux/Programacion/C Sharp/cinco_alturas_array/obj/Debug/net9.0/ref/cinco_alturas_array.dll
